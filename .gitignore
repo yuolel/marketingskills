@@ -22,6 +22,10 @@ skills-lock.json
 # Remotion video project (root only, not skills/video/)
 /video/
 
+# Generated skill packaging artifacts (per-skill zips for claude.ai upload)
+dist/
+marketing-skills-zips.zip
+
 # Editor
 *.swp
 *.swo
